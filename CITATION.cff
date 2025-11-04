@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Global Cryptocurrency Tax Regulations Database"
+authors:
+  - name: "CryptoNomadHub"
+    website: "https://cryptonomadhub.io"
+    email: "contact@cryptonomadhub.io"
+version: 1.0.0
+date-released: 2025-01-01
+url: "https://cryptonomadhub.io/data"
+repository-code: "https://github.com/darken51/cryptonomadhub-dataset"
+license: CC-BY-4.0
+keywords:
+  - cryptocurrency
+  - tax
+  - regulations
+  - capital gains
+  - blockchain
+  - fintech
+  - open data
+abstract: >
+  Comprehensive dataset of cryptocurrency tax regulations for 167 countries
+  worldwide, including capital gains rates, holding periods, legal status,
+  and AI-powered analysis. Updated monthly from official government sources.
